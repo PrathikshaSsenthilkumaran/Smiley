@@ -23,7 +23,7 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
 ```
-smile.html
+smiley.html
 <head>
     
     <title> Smiling Emoji</title>
@@ -90,7 +90,7 @@ smile.html
 
 
 ## OUTPUT
-
+![alt text](<Screenshot (81).png>)
 
 
 ## RESULT
